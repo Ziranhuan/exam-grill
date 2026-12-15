@@ -1,0 +1,4 @@
+interface:
+  display_name: "大学生期末陪练"
+  short_description: "按课堂笔记逐题练习，支持高数交互图、语言纠错、换题复测和学习报告"
+  default_prompt: "用 $exam-grill 按我的考点一次问一题，卡住时给提示，结束后生成学习报告。"
