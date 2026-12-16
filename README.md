@@ -7,11 +7,11 @@
 ## 把这句话发给支持安装 Skill 的 AI
 
 ~~~text
-请帮我安装这个 Skill https://github.com/Ziranhuan/exam-grill
-技能目录是 skills/exam-grill。请先查看说明并安装完整目录，完成后告诉我怎样开始练习。
+请帮我安装这个 Skill。技能目录链接是 https://github.com/Ziranhuan/exam-grill/tree/main/skills/exam-grill
+请先查看说明并安装完整目录，完成后告诉我怎样开始练习。
 ~~~
 
-如果工具需要直接指定技能目录，可用 [skills/exam-grill](https://github.com/Ziranhuan/exam-grill/tree/main/skills/exam-grill)。需要确认安装时，按你的工具提示操作。普通聊天窗口可以跳过安装，直接使用下面的提示词。
+需要确认安装时，按你的工具提示操作。普通聊天窗口可以跳过安装，直接使用下面的提示词。
 
 **装好后试一句**
 
